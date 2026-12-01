@@ -650,7 +650,7 @@ def _check_meter_log(c: Config, log: Path, now: float) -> str | None:
                 f"in {log.name}: that seat needs a new token")
     if not trailing and newest is not None and _header_hold(newest_row, now,
                                                             _meter_config_dir(c, _meter_account(log))):
-        # header probe held (lapsed window or capped week): meter_log writes nothing then
+        # header probe held (lapsed window): meter_log writes nothing then
         return blind_reason("header probe held, no session on this host since its window lapsed") if blind else None
     if newest is None:
         return f"meters: no usable reading near the end of {log.name}"
@@ -732,13 +732,6 @@ def _header_hold(row: dict, now: float, config_dir: Path | None) -> bool:
     meter_log then probes again: without that test a dead meter reads as held for good."""
     if row.get("source") != "ratelimit_headers":
         return False
-    sd = row.get("seven_day") or {}
-    sd_reset = _parse_ts(sd.get("resets_at"))
-    try:
-        if sd.get("utilization") is not None and float(sd["utilization"]) >= 100 and sd_reset and sd_reset > now:
-            return True
-    except (TypeError, ValueError):
-        pass
     fh_reset = _parse_ts((row.get("five_hour") or {}).get("resets_at"))
     if fh_reset is None or fh_reset > now:
         return False

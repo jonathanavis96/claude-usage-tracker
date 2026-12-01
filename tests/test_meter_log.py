@@ -516,14 +516,12 @@ class HeaderModeTests(unittest.TestCase):
         self.assertEqual(self.run_sample(self.post()), 0)
         self.assertEqual(len(self.calls), 1)
 
-    def test_a_capped_week_is_not_probed_until_its_reset(self):
+    def test_a_capped_week_is_still_probed(self):
+        # The refused call costs nothing and its 429 is the 100% reading (Dave, 2026-12-01):
+        # holding the probe left the log silent until the weekly reset.
         self.write(self.reading("2026-09-15T20:00:00+00:00", seven=100.0))
-        self.assertEqual(self.run_sample(self.post()), 0)
-        self.assertEqual(self.calls, [])
-        after_reset = datetime(2026, 9, 17, 23, 5, tzinfo=timezone.utc)
-        # The five-hour window lapsed long before; a session (the warden's anchor) starts the next.
         (self.cfg / "sessions").mkdir()
-        self.assertEqual(self.run_sample(self.post(), now=after_reset), 0)
+        self.assertEqual(self.run_sample(self.post()), 0)
         self.assertEqual(len(self.calls), 1)
 
     def test_cli_flags(self):
