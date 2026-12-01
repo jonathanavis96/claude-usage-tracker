@@ -140,7 +140,14 @@ def read_header_usage(token: str, model: str = DEFAULT_MODEL,
     except urllib.error.HTTPError as e:
         if e.code == 401:
             raise TokenRejected("401: the setup token was refused") from e
-        raise
+        # At a spent limit the reply is a 429 whose headers are still the full reading
+        # (utilization 1.0, status "rejected", the reset). That is the meter at 100%, not a
+        # failed read; a 429 without them (request rate limiting) stays an error.
+        if e.code == 429 and e.headers is not None and any(
+                k.lower() in (PREFIX + "5h-utilization", PREFIX + "7d-utilization") for k in e.headers.keys()):
+            got = dict(e.headers.items())
+        else:
+            raise
     return parse_ratelimit_headers(got, (now or (lambda: datetime.now(timezone.utc)))())
 
 

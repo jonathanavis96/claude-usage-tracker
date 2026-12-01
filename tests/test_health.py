@@ -529,9 +529,10 @@ class GsProfileTest(unittest.TestCase):
         self.write_header_meter(NOW - 3 * 3600, five_reset=NOW - 2 * 3600)
         self.dave_config_dir(sessions_touched=NOW - 3 * 3600)
         self.assertIsNone(health.first_failure(self.c, NOW))
-        # Seven-day meter at 100% until tomorrow: held as well.
+        # Seven-day meter at 100% until tomorrow is not a hold: meter_log keeps probing a capped
+        # week, so a 3 h old capped reading means the meter stopped.
         self.write_header_meter(NOW - 3 * 3600, five_reset=NOW + 3600, seven=100.0)
-        self.assertIsNone(health.first_failure(self.c, NOW))
+        self.assertIsNotNone(health.first_failure(self.c, NOW))
 
     def dave_config_dir(self, sessions_touched=None):
         """A dave config dir whose `sessions/` last changed at `sessions_touched` (None: no such dir)."""
@@ -558,11 +559,12 @@ class GsProfileTest(unittest.TestCase):
         self.dave_config_dir(sessions_touched=None)
         self.assertIsNone(health.first_failure(self.c, NOW), "no sessions/ yet: meter_log holds too")
 
-    def test_a_capped_week_stays_held_whatever_sessions_ran(self):
-        # meter_log's capped hold does not read sessions/, and a capped account cannot be probed.
+    def test_a_capped_week_is_not_held(self):
+        # meter_log keeps probing a capped week (the refused 429 is the reading), so an old
+        # capped reading with sessions run since means the meter has stopped.
         self.write_header_meter(NOW - 3 * 3600, five_reset=NOW - 2 * 3600, seven=100.0)
         self.dave_config_dir(sessions_touched=NOW - 40 * 60)
-        self.assertIsNone(health.first_failure(self.c, NOW))
+        self.assertIsNotNone(health.first_failure(self.c, NOW))
 
     def test_health_holds_exactly_when_meter_log_does(self):
         from tracker import meter_log

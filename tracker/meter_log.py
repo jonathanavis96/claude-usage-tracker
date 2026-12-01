@@ -40,11 +40,12 @@ that token, so the meters come off the rate-limit headers of a 1-token call
 probe costs a little usage and starts the five-hour window, so in this mode
 calls are at least HEADER_PROBE_SPACING_S apart, a 401 is logged as
 `token_rejected` (nothing refreshes a setup token, so there is nothing to
-re-read), and two holds skip the call without logging: `lapsed` (the last
+re-read), and one hold skips the call without logging: `lapsed` (the last
 reading's five-hour window has reset and no `claude` session has run in the
 config dir since -- probing then would start a window the window warden is
-deliberately holding back) and `capped` (seven-day meter at 100% until its
-reset). Lines from this mode carry `source: "ratelimit_headers"`, the model,
+deliberately holding back). A capped week is still probed: the API refuses
+the call (429), which spends nothing, and that 429's headers are the 100%
+reading, so the log stays current and an early reset shows. Lines from this mode carry `source: "ratelimit_headers"`, the model,
 and the other header fields under `ratelimit`.
 
     python3 -m tracker.meter_log --config-dir ~/.claude-dave --account dave \\
@@ -350,20 +351,17 @@ def _parse_ts(s) -> datetime | None:
 
 
 def header_hold(reading: dict | None, config_dir: Path, now: datetime) -> str | None:
-    """Why a header probe must not run now: "lapsed", "capped", or None to go ahead.
+    """Why a header probe must not run now: "lapsed", or None to go ahead.
 
     lapsed: the last reading's five-hour window has reset, and the config dir's
     `sessions/` directory (a file is created there by every `claude` run, interactive or
     `-p`, the window warden's anchor included) has not changed since. Nothing on this
     host has started a window, and a probe would start one itself.
-    capped: the seven-day meter read 100% and its reset is still ahead.
+    A capped week (seven-day 100%, reset ahead) is not a hold: the refused call costs
+    nothing and its 429 carries the reading. Holding it left the log silent for days.
     """
     if not reading:
         return None
-    sd = reading.get("seven_day") or {}
-    sd_reset = _parse_ts(sd.get("resets_at"))
-    if sd.get("utilization") is not None and float(sd["utilization"]) >= 100 and sd_reset and sd_reset > now:
-        return "capped"
     fh_reset = _parse_ts((reading.get("five_hour") or {}).get("resets_at"))
     if fh_reset is None or fh_reset > now:
         return None

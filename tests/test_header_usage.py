@@ -117,6 +117,31 @@ class ReadTests(unittest.TestCase):
         self.assertEqual(cm2.exception.code, 429)
 
 
+    def test_a_429_at_the_weekly_cap_is_a_reading_not_a_gap(self):
+        # Measured on Dave 2026-12-01: at 100% of the week the probe gets a 429 whose headers are
+        # the full reading (7d-utilization 1.0, status rejected, reset). Logging it as a gap left the
+        # meter stale for the rest of the week.
+        capped = {
+            "anthropic-ratelimit-unified-7d-utilization": "1.0",
+            "anthropic-ratelimit-unified-7d-reset": "1796338800",
+            "anthropic-ratelimit-unified-7d-status": "rejected",
+            "anthropic-ratelimit-unified-status": "rejected",
+            "anthropic-ratelimit-unified-representative-claim": "seven_day",
+            "anthropic-ratelimit-unified-overage-status": "rejected",
+            "anthropic-ratelimit-unified-reset": "1796338800",
+            "retry-after": "217250",
+        }
+        def post(url, headers, body):
+            raise urllib.error.HTTPError(url, 429, "Too Many Requests", capped, None)
+        u, extras, problems = read_header_usage(TOKEN, post=post, now=lambda: NOW)
+        self.assertEqual(u.seven_day, 100.0)
+        self.assertIsNone(u.five_hour)
+        self.assertTrue(u.weekly_only)
+        self.assertEqual(u.seven_day_resets_at, "2026-12-03T23:00:00+00:00")
+        self.assertEqual(extras["status"], "rejected")
+        self.assertEqual(problems, [])
+
+
 class LoadTokenTests(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.TemporaryDirectory()
