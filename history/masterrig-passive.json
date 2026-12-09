@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:18:32.411938+00:00",
+ "generated_at": "2026-12-09T09:17:31.728705+00:00",
  "until": null,
  "capture_gate": false,
  "model_normalization": {
@@ -31,7 +31,7 @@
     "since": null,
     "samples": 24641,
     "first": "2026-06-13T00:51:22.743614+02:00",
-    "last": "2026-12-08T12:17:54+00:00",
+    "last": "2026-12-09T09:17:04+00:00",
     "five_hour_last": "2026-10-31T11:20:00+00:00",
     "weekly_only_since": "2026-10-31T13:30:02.334304+02:00"
    },
@@ -39,13 +39,13 @@
     "root": "/home/grafe/.claude/projects",
     "resolves_to": "/home/grafe/.claude/projects",
     "shared_with": [],
-    "files": 11362,
-    "turns": 341085,
+    "files": 11417,
+    "turns": 342889,
     "withheld_patterns": [],
     "own_sessions": {
-     "kept": 11362,
+     "kept": 11417,
      "dropped": 215,
-     "subagent_files": 4292,
+     "subagent_files": 4296,
      "dropped_to": {
       ".claude-avis": 133
      },
@@ -60,8 +60,8 @@
      {
       "source": "live",
       "root": "/home/grafe/.claude/projects",
-      "files": 11362,
-      "turns": 341085
+      "files": 11417,
+      "turns": 342889
      }
     ]
    },
@@ -756,6 +756,42 @@
       "session": "session_01AAEXLAfMpdbzobPgfWN9Vg",
       "start": "2026-12-03T03:23:06+00:00",
       "end": "2026-12-03T05:27:09.299000+00:00",
+      "source": "transcript"
+     },
+     {
+      "session": "session_01AAEXLA3Mt1ztnzduY65z6n",
+      "start": "2026-12-08T13:28:59+00:00",
+      "end": "2026-12-08T13:59:51.314000+00:00",
+      "source": "transcript"
+     },
+     {
+      "session": "session_01AAEXL7iQYNhRHTqmTvsvQR",
+      "start": "2026-12-08T14:11:08+00:00",
+      "end": "2026-12-08T14:47:19.725000+00:00",
+      "source": "transcript"
+     },
+     {
+      "session": "session_01AAEXLAMQ5NZSbYPRY5DVv7",
+      "start": "2026-12-08T14:59:26+00:00",
+      "end": "2026-12-08T15:37:15.226000+00:00",
+      "source": "transcript"
+     },
+     {
+      "session": "session_01AAEXL833UGTPteMJL5vE31",
+      "start": "2026-12-08T16:14:25+00:00",
+      "end": "2026-12-08T17:16:12.478000+00:00",
+      "source": "transcript"
+     },
+     {
+      "session": "session_01AAEXL81dt5yVR92nRs9KQW",
+      "start": "2026-12-08T17:24:02+00:00",
+      "end": "2026-12-08T17:41:28.196000+00:00",
+      "source": "transcript"
+     },
+     {
+      "session": "session_01AAEXL7177J3s3KMmYaAKHM",
+      "start": "2026-12-08T18:07:34+00:00",
+      "end": "2026-12-08T18:50:49.389000+00:00",
       "source": "transcript"
      }
     ],
@@ -39162,6 +39198,178 @@
      "remote_sourced_turns": 0,
      "headless_tokens": {},
      "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-08T09:38:11+00:00",
+     "end": "2026-12-08T15:30:02.307161+02:00",
+     "seven_day": 78,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-5": {
+       "input": 970,
+       "output": 218488,
+       "cache_read": 67747690,
+       "cache_write": 1267809,
+       "cache_write_1h": 990192
+      },
+      "claude-sonnet-5-5": {
+       "input": 70,
+       "output": 24467,
+       "cache_read": 2098163,
+       "cache_write": 233450
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 442,
+     "remote_sourced_turns": 6,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": true
+    },
+    {
+     "start": "2026-12-08T15:30:02.307161+02:00",
+     "end": "2026-12-08T14:48:44+00:00",
+     "seven_day": 79,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-5": {
+       "input": 616,
+       "output": 379900,
+       "cache_read": 79761626,
+       "cache_write": 777651,
+       "cache_write_1h": 777651
+      },
+      "claude-sonnet-5-5": {
+       "input": 16,
+       "output": 3651,
+       "cache_read": 225470,
+       "cache_write": 92716
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 297,
+     "remote_sourced_turns": 114,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": true
+    },
+    {
+     "start": "2026-12-08T14:48:44+00:00",
+     "end": "2026-12-08T16:16:47+00:00",
+     "seven_day": 80,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-5": {
+       "input": 359,
+       "output": 117431,
+       "cache_read": 44395498,
+       "cache_write": 899961,
+       "cache_write_1h": 899961
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 153,
+     "remote_sourced_turns": 15,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": true
+    },
+    {
+     "start": "2026-12-08T16:16:47+00:00",
+     "end": "2026-12-08T17:44:44+00:00",
+     "seven_day": 81,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-5": {
+       "input": 579,
+       "output": 301740,
+       "cache_read": 84845456,
+       "cache_write": 1043440,
+       "cache_write_1h": 1043440
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 260,
+     "remote_sourced_turns": 108,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": true
+    },
+    {
+     "start": "2026-12-08T17:44:44+00:00",
+     "end": "2026-12-08T19:23:34+00:00",
+     "seven_day": 82,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-5": {
+       "input": 644,
+       "output": 196716,
+       "cache_read": 109721858,
+       "cache_write": 959379,
+       "cache_write_1h": 959379
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 278,
+     "remote_sourced_turns": 79,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": true
+    },
+    {
+     "start": "2026-12-08T19:23:34+00:00",
+     "end": "2026-12-09T00:48:23+00:00",
+     "seven_day": 83,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-5": {
+       "input": 630,
+       "output": 150907,
+       "cache_read": 105219834,
+       "cache_write": 612485,
+       "cache_write_1h": 612485
+      },
+      "claude-sonnet-4-6": {
+       "input": 10,
+       "output": 3079,
+       "cache_read": 305568,
+       "cache_write": 31237,
+       "cache_write_1h": 31237
+      },
+      "claude-sonnet-5-5": {
+       "input": 130,
+       "output": 27201,
+       "cache_read": 1070546,
+       "cache_write": 572299,
+       "cache_write_1h": 572299
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 354,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {
+      "claude-sonnet-4-6": {
+       "input": 10,
+       "output": 3079,
+       "cache_read": 305568,
+       "cache_write": 31237,
+       "cache_write_1h": 31237
+      }
+     },
+     "headless_turns": 8,
      "cloud_session": false
     }
    ],
