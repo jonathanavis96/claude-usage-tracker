@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:17:26.566397+00:00",
+ "generated_at": "2026-12-11T03:17:30.723144+00:00",
  "until": null,
  "capture_gate": false,
  "model_normalization": {
@@ -31,7 +31,7 @@
     "since": null,
     "samples": 24641,
     "first": "2026-06-13T00:51:22.743614+02:00",
-    "last": "2026-12-10T06:17:04+00:00",
+    "last": "2026-12-11T03:16:13+00:00",
     "five_hour_last": "2026-10-31T11:20:00+00:00",
     "weekly_only_since": "2026-10-31T13:30:02.334304+02:00"
    },
@@ -39,13 +39,13 @@
     "root": "/home/grafe/.claude/projects",
     "resolves_to": "/home/grafe/.claude/projects",
     "shared_with": [],
-    "files": 11435,
-    "turns": 345022,
+    "files": 11443,
+    "turns": 345543,
     "withheld_patterns": [],
     "own_sessions": {
-     "kept": 11435,
+     "kept": 11443,
      "dropped": 215,
-     "subagent_files": 4297,
+     "subagent_files": 4298,
      "dropped_to": {
       ".claude-avis": 133
      },
@@ -60,8 +60,8 @@
      {
       "source": "live",
       "root": "/home/grafe/.claude/projects",
-      "files": 11435,
-      "turns": 345022
+      "files": 11443,
+      "turns": 345543
      }
     ]
    },
@@ -39673,6 +39673,44 @@
      "headless_tokens": {},
      "headless_turns": 0,
      "cloud_session": true
+    },
+    {
+     "start": "2026-12-10T02:43:46+00:00",
+     "end": "2026-12-10T22:17:12+00:00",
+     "seven_day": 93,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-5": {
+       "input": 992,
+       "output": 220244,
+       "cache_read": 80456303,
+       "cache_write": 1241733,
+       "cache_write_1h": 1241733
+      },
+      "claude-sonnet-4-6": {
+       "input": 10,
+       "output": 3687,
+       "cache_read": 303493,
+       "cache_write": 31503,
+       "cache_write_1h": 31503
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 455,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {
+      "claude-sonnet-4-6": {
+       "input": 10,
+       "output": 3687,
+       "cache_read": 303493,
+       "cache_write": 31503,
+       "cache_write_1h": 31503
+      }
+     },
+     "headless_turns": 8,
+     "cloud_session": false
     }
    ],
    "stretches": [
