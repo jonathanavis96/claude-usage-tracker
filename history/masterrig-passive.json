@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:18:11.687281+00:00",
+ "generated_at": "2026-12-17T06:17:37.717513+00:00",
  "until": null,
  "capture_gate": false,
  "model_normalization": {
@@ -31,7 +31,7 @@
     "since": null,
     "samples": 24641,
     "first": "2026-06-13T00:51:22.743614+02:00",
-    "last": "2026-12-16T09:16:40+00:00",
+    "last": "2026-12-17T06:15:38+00:00",
     "five_hour_last": "2026-10-31T11:20:00+00:00",
     "weekly_only_since": "2026-10-31T13:30:02.334304+02:00"
    },
@@ -39,13 +39,13 @@
     "root": "/home/grafe/.claude/projects",
     "resolves_to": "/home/grafe/.claude/projects",
     "shared_with": [],
-    "files": 11636,
-    "turns": 359675,
+    "files": 11647,
+    "turns": 361508,
     "withheld_patterns": [],
     "own_sessions": {
-     "kept": 11636,
+     "kept": 11647,
      "dropped": 215,
-     "subagent_files": 4390,
+     "subagent_files": 4393,
      "dropped_to": {
       ".claude-avis": 133
      },
@@ -60,8 +60,8 @@
      {
       "source": "live",
       "root": "/home/grafe/.claude/projects",
-      "files": 11636,
-      "turns": 359675
+      "files": 11647,
+      "turns": 361508
      }
     ]
    },
@@ -41169,6 +41169,537 @@
      },
      "unpriced_tokens": 0,
      "turns": 28,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T03:43:59+00:00",
+     "end": "2026-12-16T10:23:43+00:00",
+     "seven_day": 49,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 94,
+       "output": 77114,
+       "cache_read": 10140046,
+       "cache_write": 476927,
+       "cache_write_1h": 476927
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 47,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T10:23:43+00:00",
+     "end": "2026-12-16T10:51:08+00:00",
+     "seven_day": 50,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 108,
+       "output": 83574,
+       "cache_read": 20504322,
+       "cache_write": 230524,
+       "cache_write_1h": 230524
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 52,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T10:51:08+00:00",
+     "end": "2026-12-16T11:31:10+00:00",
+     "seven_day": 51,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 118,
+       "output": 72272,
+       "cache_read": 16588049,
+       "cache_write": 281603,
+       "cache_write_1h": 281603
+      },
+      "claude-haiku-5-5": {
+       "input": 10,
+       "output": 19809,
+       "cache_read": 290077,
+       "cache_write": 98317
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 59,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T11:31:10+00:00",
+     "end": "2026-12-16T16:00:57+00:00",
+     "seven_day": 52,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 78,
+       "output": 57721,
+       "cache_read": 9679144,
+       "cache_write": 320640,
+       "cache_write_1h": 320640
+      },
+      "claude-opus-5-5": {
+       "input": 126,
+       "output": 34783,
+       "cache_read": 10522135,
+       "cache_write": 439447,
+       "cache_write_1h": 439447
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 94,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T16:00:57+00:00",
+     "end": "2026-12-16T16:38:38+00:00",
+     "seven_day": 53,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 128,
+       "output": 76298,
+       "cache_read": 20639750,
+       "cache_write": 165632,
+       "cache_write_1h": 165632
+      },
+      "claude-opus-5-5": {
+       "input": 54,
+       "output": 15620,
+       "cache_read": 2971756,
+       "cache_write": 107301,
+       "cache_write_1h": 107301
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 82,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T16:38:38+00:00",
+     "end": "2026-12-16T17:08:06+00:00",
+     "seven_day": 54,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 100,
+       "output": 57836,
+       "cache_read": 17612382,
+       "cache_write": 383812,
+       "cache_write_1h": 383812
+      },
+      "claude-opus-5-5": {
+       "input": 104,
+       "output": 25114,
+       "cache_read": 8094949,
+       "cache_write": 66843,
+       "cache_write_1h": 66843
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 96,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T17:08:06+00:00",
+     "end": "2026-12-16T17:35:18+00:00",
+     "seven_day": 55,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 122,
+       "output": 69772,
+       "cache_read": 22643277,
+       "cache_write": 185394,
+       "cache_write_1h": 185394
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 57,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T17:35:18+00:00",
+     "end": "2026-12-16T18:19:17+00:00",
+     "seven_day": 56,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 128,
+       "output": 50770,
+       "cache_read": 21810478,
+       "cache_write": 369820,
+       "cache_write_1h": 369820
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 60,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T18:31:51+00:00",
+     "end": "2026-12-16T21:15:55+00:00",
+     "seven_day": 57,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-5": {
+       "input": 120,
+       "output": 57018,
+       "cache_read": 7491993,
+       "cache_write": 205429,
+       "cache_write_1h": 205429
+      },
+      "claude-fable-5-2": {
+       "input": 48,
+       "output": 30647,
+       "cache_read": 5642537,
+       "cache_write": 291231,
+       "cache_write_1h": 291231
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 70,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T21:15:55+00:00",
+     "end": "2026-12-16T22:59:51+00:00",
+     "seven_day": 58,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 110,
+       "output": 52554,
+       "cache_read": 18386021,
+       "cache_write": 137875,
+       "cache_write_1h": 137875
+      },
+      "claude-sonnet-4-6": {
+       "input": 10,
+       "output": 4688,
+       "cache_read": 314917,
+       "cache_write": 33936,
+       "cache_write_1h": 33936
+      },
+      "claude-opus-5-5": {
+       "input": 72,
+       "output": 32102,
+       "cache_read": 4767193,
+       "cache_write": 421805,
+       "cache_write_1h": 421805
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 89,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {
+      "claude-sonnet-4-6": {
+       "input": 10,
+       "output": 4688,
+       "cache_read": 314917,
+       "cache_write": 33936,
+       "cache_write_1h": 33936
+      }
+     },
+     "headless_turns": 8,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-16T22:59:51+00:00",
+     "end": "2026-12-17T00:49:14+00:00",
+     "seven_day": 59,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-5": {
+       "input": 208,
+       "output": 93383,
+       "cache_read": 23470381,
+       "cache_write": 384305,
+       "cache_write_1h": 384305
+      },
+      "claude-fable-5-2": {
+       "input": 36,
+       "output": 13581,
+       "cache_read": 8114308,
+       "cache_write": 477217,
+       "cache_write_1h": 477217
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 109,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-17T00:49:14+00:00",
+     "end": "2026-12-17T01:16:17+00:00",
+     "seven_day": 60,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 98,
+       "output": 59959,
+       "cache_read": 18587048,
+       "cache_write": 397736,
+       "cache_write_1h": 397736
+      },
+      "claude-opus-5-5": {
+       "input": 66,
+       "output": 24759,
+       "cache_read": 8726650,
+       "cache_write": 45071,
+       "cache_write_1h": 45071
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 74,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-17T01:16:17+00:00",
+     "end": "2026-12-17T01:37:11+00:00",
+     "seven_day": 61,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 56,
+       "output": 45322,
+       "cache_read": 12413567,
+       "cache_write": 151968,
+       "cache_write_1h": 151968
+      },
+      "claude-sonnet-5-5": {
+       "input": 254,
+       "output": 140152,
+       "cache_read": 28337337,
+       "cache_write": 342794
+      },
+      "claude-opus-5-5": {
+       "input": 74,
+       "output": 17115,
+       "cache_read": 7868219,
+       "cache_write": 115273,
+       "cache_write_1h": 115273
+      },
+      "<synthetic>": {
+       "input": 0,
+       "output": 0,
+       "cache_read": 0,
+       "cache_write": 0
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 191,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-17T01:37:11+00:00",
+     "end": "2026-12-17T02:02:53+00:00",
+     "seven_day": 62,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-sonnet-5-5": {
+       "input": 192,
+       "output": 56645,
+       "cache_read": 37361171,
+       "cache_write": 98383
+      },
+      "claude-fable-5-2": {
+       "input": 70,
+       "output": 41296,
+       "cache_read": 11555756,
+       "cache_write": 328739,
+       "cache_write_1h": 328739
+      },
+      "claude-opus-5-5": {
+       "input": 52,
+       "output": 13726,
+       "cache_read": 2672475,
+       "cache_write": 136720,
+       "cache_write_1h": 136720
+      },
+      "<synthetic>": {
+       "input": 0,
+       "output": 0,
+       "cache_read": 0,
+       "cache_write": 0
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 151,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-17T02:02:53+00:00",
+     "end": "2026-12-17T02:19:49+00:00",
+     "seven_day": 63,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-fable-5-2": {
+       "input": 94,
+       "output": 62216,
+       "cache_read": 17148926,
+       "cache_write": 189986,
+       "cache_write_1h": 189986
+      },
+      "claude-opus-5-5": {
+       "input": 46,
+       "output": 19861,
+       "cache_read": 7119048,
+       "cache_write": 48722,
+       "cache_write_1h": 48722
+      },
+      "claude-sonnet-5-5": {
+       "input": 102,
+       "output": 76819,
+       "cache_read": 7735265,
+       "cache_write": 238011
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 113,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-17T02:19:49+00:00",
+     "end": "2026-12-17T03:39:16+00:00",
+     "seven_day": 64,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-sonnet-5-5": {
+       "input": 640,
+       "output": 80280,
+       "cache_read": 108857838,
+       "cache_write": 153512
+      },
+      "claude-fable-5-2": {
+       "input": 42,
+       "output": 17991,
+       "cache_read": 9511796,
+       "cache_write": 591667,
+       "cache_write_1h": 591667
+      },
+      "claude-opus-5-5": {
+       "input": 64,
+       "output": 17982,
+       "cache_read": 10887756,
+       "cache_write": 42053,
+       "cache_write_1h": 42053
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 363,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-17T03:39:16+00:00",
+     "end": "2026-12-17T04:02:58+00:00",
+     "seven_day": 65,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-sonnet-5-5": {
+       "input": 172,
+       "output": 16309,
+       "cache_read": 34236531,
+       "cache_write": 26307
+      },
+      "claude-fable-5-2": {
+       "input": 22,
+       "output": 7101,
+       "cache_read": 2231733,
+       "cache_write": 229293,
+       "cache_write_1h": 229293
+      }
+     },
+     "unpriced_tokens": 0,
+     "turns": 95,
      "remote_sourced_turns": 0,
      "headless_tokens": {},
      "headless_turns": 0,
