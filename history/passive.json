@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:17:41.960669+00:00",
+ "generated_at": "2026-12-21T15:17:46.693650+00:00",
  "plan_ratio_5x_to_20x": 0.2532,
  "split": {
   "input": 0.0,
@@ -386,8 +386,8 @@
   }
  },
  "session_tokens": {
-  "claude-sonnet-4-6": 300142,
-  "claude-opus-5-5": 8256972,
+  "claude-sonnet-4-6": 305592,
+  "claude-opus-5-5": 8332014,
   "claude-fable-5-1": 175168
  },
  "weekly_windows": {
