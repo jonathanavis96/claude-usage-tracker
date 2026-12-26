@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:17:58.424533+00:00",
+ "generated_at": "2026-12-26T21:17:49.001130+00:00",
  "until": null,
  "capture_gate": false,
  "model_normalization": {
@@ -31,7 +31,7 @@
     "since": null,
     "samples": 24641,
     "first": "2026-06-13T00:51:22.743614+02:00",
-    "last": "2026-12-26T00:17:51+00:00",
+    "last": "2026-12-26T21:16:51+00:00",
     "five_hour_last": "2026-10-31T11:20:00+00:00",
     "weekly_only_since": "2026-10-31T13:30:02.334304+02:00"
    },
@@ -39,11 +39,11 @@
     "root": "/home/grafe/.claude/projects",
     "resolves_to": "/home/grafe/.claude/projects",
     "shared_with": [],
-    "files": 11850,
-    "turns": 380633,
+    "files": 11851,
+    "turns": 380916,
     "withheld_patterns": [],
     "own_sessions": {
-     "kept": 11850,
+     "kept": 11851,
      "dropped": 215,
      "subagent_files": 4423,
      "dropped_to": {
@@ -60,8 +60,8 @@
      {
       "source": "live",
       "root": "/home/grafe/.claude/projects",
-      "files": 11850,
-      "turns": 380633
+      "files": 11851,
+      "turns": 380916
      }
     ]
    },
@@ -44278,6 +44278,58 @@
       }
      },
      "headless_turns": 7,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-25T18:21:36+00:00",
+     "end": "2026-12-26T08:43:58+00:00",
+     "seven_day": 2,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-sonnet-4-6": {
+       "input": 10,
+       "output": 4820,
+       "cache_read": 318274,
+       "cache_write": 36097,
+       "cache_write_1h": 36097
+      },
+      "claude-opus-5-5": {
+       "input": 4,
+       "output": 593,
+       "cache_read": 18743,
+       "cache_write": 24272,
+       "cache_write_1h": 24272
+      },
+      "claude-opus-5-6": {
+       "input": 218,
+       "output": 88890,
+       "cache_read": 39871973,
+       "cache_write": 2011003,
+       "cache_write_1h": 2011003
+      },
+      "claude-sonnet-5-6": {
+       "input": 48,
+       "output": 12201,
+       "cache_read": 467164,
+       "cache_write": 231190,
+       "cache_write_1h": 231190
+      }
+     },
+     "unpriced_tokens": 42682687,
+     "turns": 142,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {
+      "claude-sonnet-4-6": {
+       "input": 10,
+       "output": 4820,
+       "cache_read": 318274,
+       "cache_write": 36097,
+       "cache_write_1h": 36097
+      }
+     },
+     "headless_turns": 8,
      "cloud_session": false
     }
    ],
