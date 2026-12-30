@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:18:13.702463+00:00",
+ "generated_at": "2026-12-30T09:17:51.505241+00:00",
  "until": null,
  "capture_gate": false,
  "model_normalization": {
@@ -31,7 +31,7 @@
     "since": null,
     "samples": 24641,
     "first": "2026-06-13T00:51:22.743614+02:00",
-    "last": "2026-12-29T12:16:12+00:00",
+    "last": "2026-12-30T09:15:58+00:00",
     "five_hour_last": "2026-10-31T11:20:00+00:00",
     "weekly_only_since": "2026-10-31T13:30:02.334304+02:00"
    },
@@ -39,11 +39,11 @@
     "root": "/home/grafe/.claude/projects",
     "resolves_to": "/home/grafe/.claude/projects",
     "shared_with": [],
-    "files": 11906,
-    "turns": 386316,
+    "files": 11928,
+    "turns": 387543,
     "withheld_patterns": [],
     "own_sessions": {
-     "kept": 11906,
+     "kept": 11928,
      "dropped": 215,
      "subagent_files": 4449,
      "dropped_to": {
@@ -60,8 +60,8 @@
      {
       "source": "live",
       "root": "/home/grafe/.claude/projects",
-      "files": 11906,
-      "turns": 386316
+      "files": 11928,
+      "turns": 387543
      }
     ]
    },
@@ -44647,6 +44647,149 @@
      },
      "unpriced_tokens": 114099510,
      "turns": 292,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-29T10:07:17+00:00",
+     "end": "2026-12-29T12:34:58+00:00",
+     "seven_day": 14,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-6": {
+       "input": 584,
+       "output": 256938,
+       "cache_read": 132406556,
+       "cache_write": 2678566,
+       "cache_write_1h": 2678566
+      },
+      "<synthetic>": {
+       "input": 0,
+       "output": 0,
+       "cache_read": 0,
+       "cache_write": 0
+      }
+     },
+     "unpriced_tokens": 135342644,
+     "turns": 290,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-29T12:34:58+00:00",
+     "end": "2026-12-29T16:15:31+00:00",
+     "seven_day": 15,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-6": {
+       "input": 493,
+       "output": 217367,
+       "cache_read": 103892936,
+       "cache_write": 3822168,
+       "cache_write_1h": 3822168
+      }
+     },
+     "unpriced_tokens": 107932964,
+     "turns": 237,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-29T16:15:31+00:00",
+     "end": "2026-12-29T19:28:15+00:00",
+     "seven_day": 16,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-6": {
+       "input": 570,
+       "output": 215101,
+       "cache_read": 101389844,
+       "cache_write": 1962758,
+       "cache_write_1h": 1962758
+      }
+     },
+     "unpriced_tokens": 103568273,
+     "turns": 275,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {},
+     "headless_turns": 0,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-29T19:28:15+00:00",
+     "end": "2026-12-29T22:52:27+00:00",
+     "seven_day": 17,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-sonnet-4-6": {
+       "input": 10,
+       "output": 4649,
+       "cache_read": 331639,
+       "cache_write": 37576,
+       "cache_write_1h": 37576
+      },
+      "claude-opus-5-6": {
+       "input": 608,
+       "output": 282815,
+       "cache_read": 101906736,
+       "cache_write": 1324764,
+       "cache_write_1h": 1324764
+      },
+      "claude-sonnet-5-6": {
+       "input": 86,
+       "output": 20505,
+       "cache_read": 849859,
+       "cache_write": 353496,
+       "cache_write_1h": 353496
+      }
+     },
+     "unpriced_tokens": 104738869,
+     "turns": 348,
+     "remote_sourced_turns": 0,
+     "headless_tokens": {
+      "claude-sonnet-4-6": {
+       "input": 10,
+       "output": 4649,
+       "cache_read": 331639,
+       "cache_write": 37576,
+       "cache_write_1h": 37576
+      }
+     },
+     "headless_turns": 8,
+     "cloud_session": false
+    },
+    {
+     "start": "2026-12-29T22:52:27+00:00",
+     "end": "2026-12-30T08:48:40+00:00",
+     "seven_day": 18,
+     "five_hour_measured": false,
+     "d7": 1,
+     "d5": 0,
+     "tokens": {
+      "claude-opus-5-6": {
+       "input": 634,
+       "output": 316919,
+       "cache_read": 126500116,
+       "cache_write": 2707984,
+       "cache_write_1h": 2707984
+      }
+     },
+     "unpriced_tokens": 129525653,
+     "turns": 309,
      "remote_sourced_turns": 0,
      "headless_tokens": {},
      "headless_turns": 0,
